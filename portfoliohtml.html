@@ -1,0 +1,431 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio | Frontend Developer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #0b0f19;
+            color: white;
+        }
+
+        /* Navbar */
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: #111827;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #b8c1d1;
+            font-size: 19px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background: #38bdf8;
+            color: #0b0f19;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: translateY(-4px);
+        }
+
+        /* Common Section */
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .heading {
+            text-align: center;
+            font-size: 35px;
+            margin-bottom: 40px;
+        }
+
+        .heading span {
+            color: #38bdf8;
+        }
+
+        /* About */
+
+        .about {
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .about p {
+            color: #b8c1d1;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        /* Skills */
+
+        .skills-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .skill {
+            background: #1e293b;
+            padding: 20px 35px;
+            border-radius: 10px;
+            transition: 0.3s;
+            border: 1px solid #334155;
+        }
+
+        .skill:hover {
+            background: #38bdf8;
+            color: #0b0f19;
+            transform: translateY(-7px);
+        }
+
+        /* Projects */
+
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(56, 189, 248, 0.15);
+        }
+
+        .project-card h3 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            color: #b8c1d1;
+            line-height: 1.6;
+        }
+
+        /* Contact */
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            color: #b8c1d1;
+            margin-bottom: 20px;
+        }
+
+        .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        /* Footer */
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111827;
+            color: #b8c1d1;
+        }
+
+        /* Responsive Design */
+
+        @media(max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0;
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            section {
+                padding: 60px 7%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+
+        <div class="logo">MyPortfolio.</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+
+        <h1>Hello, I'm <span>Sunny Kumar</span></h1>
+
+        <p>Computer Science Student | Aspiring Frontend Developer</p>
+
+        <a href="#projects" class="btn">Explore My Work</a>
+
+    </section>
+
+
+    <!-- About Section -->
+
+    <section id="about">
+
+        <h2 class="heading">About <span>Me</span></h2>
+
+        <div class="about">
+
+            <p>
+                Hello! I am a Computer Science Engineering student
+                passionate about web development and technology.
+
+                I enjoy creating modern, responsive and user-friendly
+                websites using HTML, CSS and JavaScript.
+
+                My goal is to become a skilled software developer
+                and build projects that solve real-world problems.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills Section -->
+
+    <section id="skills">
+
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill">HTML</div>
+
+            <div class="skill">CSS</div>
+
+            <div class="skill">JavaScript</div>
+
+            <div class="skill">C++</div>
+
+            <div class="skill">Python</div>
+
+            <div class="skill">Git & GitHub</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+
+    <section id="projects">
+
+        <h2 class="heading">My <span>Projects</span></h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    A responsive personal portfolio website
+                    created using HTML and CSS.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>Calculator</h3>
+
+                <p>
+                    A basic calculator application
+                    developed using HTML, CSS and JavaScript.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>Image Gallery</h3>
+
+                <p>
+                    An interactive image gallery
+                    with responsive design and smooth effects.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Resume Section -->
+
+    <section class="contact">
+
+        <h2 class="heading">My <span>Resume</span></h2>
+
+        <p>Interested in knowing more about my work and education?</p>
+
+        <a href="resume.pdf" download class="btn">
+            Download Resume
+        </a>
+
+    </section>
+
+
+    <!-- Contact Section -->
+
+    <section id="contact">
+
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <div class="contact">
+
+            <p>Feel free to connect with me!</p>
+
+            <p>Email:
+                <a href="mailto:sunnyssr54@gmail.com">
+                    sunnyssr54@gmail.com
+                </a>
+            </p>
+
+            <p>GitHub:
+                <a href="https://github.com/" target="_blank">
+                    Visit My GitHub
+                </a>
+            </p>
+
+            <p>LinkedIn:
+                <a href="https://linkedin.com/" target="_blank">
+                    Visit My LinkedIn
+                </a>
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 Your Name | All Rights Reserved.</p>
+
+    </footer>
+
+
+</body>
+</html>
+</body>
+</html>
